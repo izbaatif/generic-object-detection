@@ -1,0 +1,3 @@
+MS_threshold = 0.05
+SS_n_segments = 600
+CC_theta = 0.5
